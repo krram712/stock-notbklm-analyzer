@@ -1,0 +1,312 @@
+STOCK STRATEGIES, PATTERNS & PYTHON ANALYSIS SCRIPTS - COMPLETE REFERENCE
+
+===========================================================================
+PART 1: CHART PATTERNS
+===========================================================================
+
+REVERSAL PATTERNS (signal trend change)
+1. Head and Shoulders
+   - Three peaks: left shoulder, head (highest), right shoulder
+   - Neckline breakout = sell signal
+   - Most reliable reversal pattern
+   - Target: distance from head to neckline projected downward
+
+2. Inverse Head and Shoulders
+   - Opposite of above = buy signal
+   - Forms at bottom of downtrend
+
+3. Double Top (M Pattern)
+   - Two peaks at same resistance level
+   - Bearish reversal after second peak fails
+   - Confirmed on neckline break
+
+4. Double Bottom (W Pattern)
+   - Two troughs at same support level
+   - Bullish reversal - buy on breakout above neckline
+
+5. Triple Top / Triple Bottom
+   - Three tests of same level
+   - Stronger signal than double top/bottom
+
+6. Rounding Bottom (Saucer)
+   - Slow gradual reversal from downtrend to uptrend
+   - Long-term bullish signal
+
+CONTINUATION PATTERNS (trend continues)
+7. Bull/Bear Flag
+   - Strong move (flagpole) followed by tight consolidation
+   - Breakout in direction of original move
+   - Target = flagpole length added to breakout point
+
+8. Pennant
+   - Similar to flag but converging trendlines
+   - Short-term continuation pattern
+
+9. Ascending/Descending Triangle
+   - Ascending: flat top + rising bottom = bullish
+   - Descending: flat bottom + falling top = bearish
+   - Breakout determines direction
+
+10. Cup and Handle
+    - U-shaped base (cup) + small pullback (handle)
+    - Bullish continuation pattern
+    - William O'Neil's classic pattern
+
+11. Wedge (Rising/Falling)
+    - Rising wedge = bearish (breakout downward)
+    - Falling wedge = bullish (breakout upward)
+
+12. Rectangle / Channel
+    - Price bounces between parallel support/resistance
+    - Trade the range or breakout
+
+===========================================================================
+PART 2: CANDLESTICK PATTERNS
+===========================================================================
+
+BULLISH CANDLESTICK PATTERNS
+- Hammer: small body, long lower wick, at bottom of downtrend
+- Inverted Hammer: small body, long upper wick, bullish after downtrend
+- Bullish Engulfing: large green candle engulfs previous red candle
+- Morning Star: 3-candle pattern, gap down + small candle + strong green
+- Piercing Line: green candle closes above midpoint of prior red candle
+- Three White Soldiers: three consecutive bullish candles
+- Doji at support: indecision after downtrend = potential reversal
+
+BEARISH CANDLESTICK PATTERNS
+- Shooting Star: small body, long upper wick, at top of uptrend
+- Hanging Man: small body, long lower wick, at top of uptrend
+- Bearish Engulfing: large red candle engulfs prior green candle
+- Evening Star: 3-candle pattern, gap up + small candle + strong red
+- Dark Cloud Cover: red candle closes below midpoint of prior green candle
+- Three Black Crows: three consecutive bearish candles
+
+NEUTRAL / INDECISION
+- Doji: open and close are same, cross shape
+- Spinning Top: small body, long wicks both sides
+- Marubozu: no wicks, strong momentum candle
+
+===========================================================================
+PART 3: KEY TECHNICAL INDICATORS
+===========================================================================
+
+TREND INDICATORS
+- SMA (Simple Moving Average): average price over N periods
+  * 50 SMA = medium-term trend
+  * 200 SMA = long-term trend
+  * Golden Cross: 50 SMA crosses above 200 SMA = bullish
+  * Death Cross: 50 SMA crosses below 200 SMA = bearish
+
+- EMA (Exponential Moving Average): weights recent prices more
+  * More responsive than SMA
+  * 9 EMA, 21 EMA popular for short-term traders
+
+- MACD (Moving Average Convergence Divergence)
+  * MACD Line = 12 EMA - 26 EMA
+  * Signal Line = 9 EMA of MACD
+  * Histogram = MACD - Signal
+  * Bullish: MACD crosses above signal line
+  * Bearish: MACD crosses below signal line
+
+MOMENTUM INDICATORS
+- RSI (Relative Strength Index): 0-100 oscillator
+  * Above 70 = overbought (potential sell)
+  * Below 30 = oversold (potential buy)
+  * Divergence = strong signal
+
+- Stochastic Oscillator
+  * %K and %D lines
+  * Overbought above 80, oversold below 20
+
+VOLATILITY INDICATORS
+- Bollinger Bands: 20 SMA +/- 2 standard deviations
+  * Price touching upper band = overbought
+  * Price touching lower band = oversold
+  * Band squeeze = volatility breakout coming
+
+- ATR (Average True Range): measures volatility, used for stop losses
+
+VOLUME INDICATORS
+- OBV (On-Balance Volume): adds volume on up days, subtracts on down days
+- Volume Profile: shows where most trading activity occurred
+- VWAP: Volume Weighted Average Price, institutional benchmark
+
+===========================================================================
+PART 4: TRADING STRATEGIES
+===========================================================================
+
+1. TREND FOLLOWING
+   - Buy when price is above 200 SMA + 50 SMA trending up
+   - Sell when price breaks below 50 SMA
+   - Works best in trending markets
+
+2. MEAN REVERSION
+   - Buy when RSI < 30 or price touches lower Bollinger Band
+   - Sell when RSI > 70 or price touches upper Bollinger Band
+   - Works best in ranging markets
+
+3. BREAKOUT TRADING
+   - Buy when price breaks above resistance with high volume
+   - Set stop loss just below breakout level
+   - Target = height of pattern added to breakout
+
+4. MOMENTUM STRATEGY
+   - Buy stocks that have risen the most in past 3-12 months
+   - Sell stocks that have fallen the most
+   - Rebalance monthly or quarterly
+
+5. SWING TRADING
+   - Hold positions 2-10 days
+   - Use daily charts, enter on pullbacks to key MAs
+   - Risk 1-2% per trade
+
+6. VALUE INVESTING (Fundamental)
+   - P/E ratio below sector average
+   - P/B ratio below 1
+   - Strong free cash flow
+   - Low debt-to-equity
+
+===========================================================================
+PART 5: PYTHON SCRIPTS FOR STOCK ANALYSIS
+===========================================================================
+
+SCRIPT 1: Download Stock Data and Plot
+Install: pip install yfinance matplotlib pandas
+
+import yfinance as yf
+import matplotlib.pyplot as plt
+
+ticker = "AAPL"
+stock = yf.download(ticker, start="2023-01-01", end="2024-12-31")
+fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(14, 8))
+ax1.plot(stock['Close'], label='Close Price')
+ax1.set_title(ticker + ' Stock Price')
+ax2.bar(stock.index, stock['Volume'], color='blue', alpha=0.5)
+plt.tight_layout()
+plt.show()
+
+SCRIPT 2: Moving Average Crossover Strategy (Golden/Death Cross)
+
+import yfinance as yf
+import pandas as pd
+
+def ma_crossover(ticker, short=50, long=200):
+    df = yf.download(ticker, period="5y")
+    df['SMA_short'] = df['Close'].rolling(short).mean()
+    df['SMA_long'] = df['Close'].rolling(long).mean()
+    df['Signal'] = 0
+    df.loc[df['SMA_short'] > df['SMA_long'], 'Signal'] = 1
+    df['Position'] = df['Signal'].diff()
+    buys = df[df['Position'] == 1]
+    sells = df[df['Position'] == -1]
+    print("Buy signals:", len(buys))
+    print("Sell signals:", len(sells))
+    return df
+
+df = ma_crossover("AAPL")
+
+SCRIPT 3: RSI Calculation and Signals
+
+import yfinance as yf
+
+def calculate_rsi(df, period=14):
+    delta = df['Close'].diff()
+    gain = delta.where(delta > 0, 0).rolling(period).mean()
+    loss = (-delta.where(delta < 0, 0)).rolling(period).mean()
+    rs = gain / loss
+    return 100 - (100 / (1 + rs))
+
+df = yf.download("TSLA", period="1y")
+df['RSI'] = calculate_rsi(df)
+print("Overbought (RSI>70):", df[df['RSI'] > 70].index.tolist())
+print("Oversold (RSI<30):", df[df['RSI'] < 30].index.tolist())
+
+SCRIPT 4: Bollinger Bands Strategy
+
+import yfinance as yf
+
+def bollinger_bands(ticker, period=20, std_mult=2):
+    df = yf.download(ticker, period="1y")
+    df['SMA'] = df['Close'].rolling(period).mean()
+    df['STD'] = df['Close'].rolling(period).std()
+    df['Upper'] = df['SMA'] + (std_mult * df['STD'])
+    df['Lower'] = df['SMA'] - (std_mult * df['STD'])
+    df['Buy_Signal'] = df['Close'] < df['Lower']
+    df['Sell_Signal'] = df['Close'] > df['Upper']
+    return df
+
+df = bollinger_bands("MSFT")
+
+SCRIPT 5: Simple Strategy Backtest (MA Crossover)
+
+import yfinance as yf
+
+def backtest(ticker):
+    df = yf.download(ticker, period="3y")
+    df['SMA50'] = df['Close'].rolling(50).mean()
+    df['SMA200'] = df['Close'].rolling(200).mean()
+    df['Signal'] = (df['SMA50'] > df['SMA200']).astype(int)
+    df['Returns'] = df['Close'].pct_change()
+    df['Strategy_Returns'] = df['Signal'].shift(1) * df['Returns']
+    strategy_total = (1 + df['Strategy_Returns']).cumprod().iloc[-1]
+    buyhold_total = (1 + df['Returns']).cumprod().iloc[-1]
+    print("Strategy Return: " + str(round((strategy_total - 1) * 100, 2)) + "%")
+    print("Buy and Hold Return: " + str(round((buyhold_total - 1) * 100, 2)) + "%")
+
+backtest("SPY")
+
+SCRIPT 6: Scan Multiple Stocks for RSI Oversold Conditions
+
+import yfinance as yf
+import pandas as pd
+
+def scan_oversold(tickers, threshold=30):
+    results = []
+    for t in tickers:
+        try:
+            df = yf.download(t, period="3mo", progress=False)
+            delta = df['Close'].diff()
+            gain = delta.where(delta > 0, 0).rolling(14).mean()
+            loss = (-delta.where(delta < 0, 0)).rolling(14).mean()
+            rsi = 100 - (100 / (1 + gain / loss))
+            current = rsi.iloc[-1]
+            if current < threshold:
+                results.append({'Ticker': t, 'RSI': round(current, 2)})
+        except Exception:
+            pass
+    return pd.DataFrame(results).sort_values('RSI')
+
+watchlist = ["AAPL", "GOOGL", "MSFT", "TSLA", "NVDA", "META", "AMZN", "NFLX"]
+print(scan_oversold(watchlist))
+
+SCRIPT 7: MACD Signal Generator
+
+import yfinance as yf
+
+def macd_signals(ticker):
+    df = yf.download(ticker, period="1y")
+    ema12 = df['Close'].ewm(span=12, adjust=False).mean()
+    ema26 = df['Close'].ewm(span=26, adjust=False).mean()
+    df['MACD'] = ema12 - ema26
+    df['Signal_Line'] = df['MACD'].ewm(span=9, adjust=False).mean()
+    df['Histogram'] = df['MACD'] - df['Signal_Line']
+    df['Buy'] = (df['MACD'] > df['Signal_Line']) & (df['MACD'].shift(1) <= df['Signal_Line'].shift(1))
+    df['Sell'] = (df['MACD'] < df['Signal_Line']) & (df['MACD'].shift(1) >= df['Signal_Line'].shift(1))
+    return df
+
+df = macd_signals("NVDA")
+print("MACD Buy signals:", df[df['Buy']].index.tolist())
+
+===========================================================================
+PART 6: RISK MANAGEMENT RULES
+===========================================================================
+1. Never risk more than 1-2% of account on a single trade
+2. Always set stop loss before entering a trade
+3. Position size formula: (Account Value x Risk Percent) / (Entry Price - Stop Loss Price)
+4. Risk to Reward minimum 1:2 (risk 1 dollar to make 2 dollars)
+5. Diversify across sectors and asset classes
+6. Never average down on a losing position without a plan
+7. Keep a trading journal - track all trades with reasoning
+8. Do not overtrade - quality over quantity
+9. Protect profits with trailing stop losses
+10. Never trade with money you cannot afford to lose

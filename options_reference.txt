@@ -1,0 +1,380 @@
+OPTIONS TRADING COMPLETE REFERENCE GUIDE
+=========================================
+Comprehensive guide to options trading: strategies, risk management, Greeks, signals, and tools.
+
+═══════════════════════════════════════════════
+PART 1: OPTIONS FUNDAMENTALS
+═══════════════════════════════════════════════
+
+WHAT IS AN OPTION?
+An option is a contract giving the buyer the RIGHT (not obligation) to buy or sell 100 shares of stock at a specific price (strike) before expiration date. The seller (writer) receives premium and takes on the obligation.
+
+CALL OPTION: Right to BUY 100 shares at the strike price
+PUT OPTION:  Right to SELL 100 shares at the strike price
+
+Key Terms:
+- Strike Price: The price at which you can buy/sell the stock
+- Expiration Date: When the option contract expires
+- Premium: The price you pay for the option (per share, x100 for 1 contract)
+- In-the-Money (ITM): Call when price > strike; Put when price < strike
+- At-the-Money (ATM): Price ≈ strike
+- Out-of-the-Money (OTM): Call when price < strike; Put when price > strike
+- Intrinsic Value: ITM amount (max 0, stock - strike for calls)
+- Time Value (Extrinsic): Premium above intrinsic value (decays over time)
+- Open Interest (OI): Number of outstanding contracts
+- Volume: Contracts traded today
+
+═══════════════════════════════════════════════
+PART 2: THE GREEKS — MEASURING RISK
+═══════════════════════════════════════════════
+
+DELTA (Δ) — Price Sensitivity
+- Range: 0 to 1 for calls, -1 to 0 for puts
+- Delta 0.50 = option moves $0.50 for every $1 the stock moves
+- ATM options ≈ Delta 0.50 (also = probability of expiring ITM)
+- Deep ITM calls: Delta approaching 1.0 (moves like stock)
+- Deep OTM calls: Delta approaching 0 (barely moves)
+- Interpretation: Delta 0.30 = 30% probability of expiring ITM
+
+GAMMA (Γ) — Rate of Delta Change
+- How much Delta changes per $1 move in stock
+- Highest for ATM options near expiration (dangerous — explosive moves)
+- Long options: Positive Gamma (benefits from big moves)
+- Short options: Negative Gamma (hurt by big moves)
+
+THETA (Θ) — Time Decay
+- How much option loses per day as time passes (your enemy as buyer)
+- ATM options lose the most time value per day
+- Theta ACCELERATES as expiration approaches (most decay in last 30 days)
+- Buyers: Theta works AGAINST you (you're paying for time)
+- Sellers: Theta works FOR you (you collect decay)
+- Rule: Options lose roughly 1/3 of time value in last week before expiry
+
+VEGA (ν) — Volatility Sensitivity
+- How much option price changes per 1% change in IV
+- Long options: Positive Vega (benefit from IV expansion)
+- Short options: Negative Vega (hurt by IV expansion)
+- Before earnings: IV inflates (buyers overpay)
+- After earnings: IV collapses (IV crush — destroys long option value)
+
+RHO (ρ) — Interest Rate Sensitivity
+- Least important for most traders
+- Calls positive Rho (benefit from rate rises)
+- Puts negative Rho
+
+PRACTICAL GREEKS SUMMARY:
+- Buying calls/puts: You have + Delta, + Gamma, + Vega, - Theta
+- Selling calls/puts: You have - Delta, - Gamma, - Vega, + Theta
+
+═══════════════════════════════════════════════
+PART 3: IMPLIED VOLATILITY (IV) & IV RANK
+═══════════════════════════════════════════════
+
+IMPLIED VOLATILITY (IV)
+IV is the market's expectation of how much a stock will move over the next year, expressed as an annualized percentage.
+
+IV 30% = market expects the stock to move ±30% over 1 year
+IV is derived from option prices (reverse-engineered from Black-Scholes)
+
+HIGH IV = Expensive options → Better to SELL
+LOW IV = Cheap options → Better to BUY
+
+IV RANK (IVR)
+IVR = (Current IV - 52-week Low IV) / (52-week High IV - 52-week Low IV) × 100
+
+IVR 0  = IV at its 52-week low (cheapest options have been)
+IVR 50 = IV in the middle of its 52-week range
+IVR 100 = IV at its 52-week high (most expensive options have been)
+
+TRADING RULES BY IV RANK:
+IVR > 50: Sell premium (sell credit spreads, covered calls, cash-secured puts)
+IVR < 25: Buy premium (buy calls/puts, debit spreads)
+IVR 25-50: Neutral strategies (iron condors with caution)
+
+IV CRUSH (Earnings Effect):
+Before earnings: IV spikes 20-50% above normal
+After earnings (even on good news): IV collapses back to normal
+→ NEVER buy naked calls/puts before earnings — you'll lose to IV crush
+→ Selling straddles before earnings can profit from IV crush
+
+═══════════════════════════════════════════════
+PART 4: OPTIONS STRATEGIES — WITH RISK/REWARD
+═══════════════════════════════════════════════
+
+STRATEGY 1: LONG CALL (Bullish)
+Setup: Buy 1 call option
+Max Profit: Unlimited (stock can go infinitely high)
+Max Loss: Premium paid (defined risk)
+Best When: Strong bullish signal, low IV rank (<30), expecting big move up
+Delta: Positive (profits as stock rises)
+Risk: Time decay works against you every day
+Example: AAPL $185 call @ $3.50 premium (cost $350 for 1 contract)
+  → AAPL hits $195: Profit = (195-185-3.50) × 100 = $650
+  → AAPL stays $180: Loss = -$350 (full premium)
+
+STRATEGY 2: LONG PUT (Bearish)
+Setup: Buy 1 put option
+Max Profit: Stock price × 100 (if stock goes to 0)
+Max Loss: Premium paid
+Best When: Strong bearish signal, low IV, expecting big move down
+Use as INSURANCE on existing long positions (protective put)
+
+STRATEGY 3: COVERED CALL (Neutral to Mildly Bullish — Income)
+Setup: Own 100 shares + Sell 1 OTM call
+Premium collected: Monthly income regardless of direction
+Max Profit: (Strike - Purchase Price + Premium) × 100
+Max Loss: (Stock purchase price - Premium) × 100 (if stock goes to 0)
+Best When: Stock is rangebound, you own shares, high IV rank
+Rule: Sell calls at 30-45 DTE, at the 0.30 Delta strike
+      Close at 50% profit — don't hold to expiration
+
+STRATEGY 4: CASH-SECURED PUT (Neutral to Bullish — Income)
+Setup: Sell 1 OTM put + hold cash to buy shares if assigned
+Premium collected: Immediate income
+Max Profit: Premium collected (stock stays above strike)
+Max Loss: (Strike - Premium) × 100 (if stock goes to 0)
+Best When: Stock you WANT to own, high IV rank, price near support
+Risk: You may be assigned and have to buy at the strike price
+
+STRATEGY 5: BULL CALL SPREAD (Defined Risk Bullish)
+Setup: Buy lower strike call + Sell higher strike call (same expiry)
+Max Profit: (Width of spread - Net Debit) × 100
+Max Loss: Net debit paid
+Example: Buy $185 call @ $4.00, Sell $190 call @ $1.50
+         Net debit = $2.50 ($250 per contract)
+         Max profit = ($5.00 - $2.50) × 100 = $250
+Best When: Bullish signal but uncertain about speed of move, moderate IV
+Advantage: Cheaper than naked call, defined risk, breaks even sooner
+Target: Exit at 50-70% of max profit
+
+STRATEGY 6: BEAR PUT SPREAD (Defined Risk Bearish)
+Setup: Buy higher strike put + Sell lower strike put (same expiry)
+Same mechanics as bull call spread but for bearish moves
+Best When: Bearish signal, avoid IV crush risk
+
+STRATEGY 7: IRON CONDOR (Neutral — Income)
+Setup: Sell OTM call spread + Sell OTM put spread
+Profit zone: Stock stays between the two short strikes
+Max Profit: Total credit received
+Max Loss: Width of widest spread - Credit received
+Best When: IVR > 50, rangebound stock, after earnings
+Example: Sell $195/$200 call spread + Sell $170/$165 put spread
+         If stock stays between $170-$195 at expiry → full profit
+
+STRATEGY 8: LONG STRADDLE (Expecting Big Move Either Direction)
+Setup: Buy ATM call + Buy ATM put (same strike, same expiry)
+Max Profit: Unlimited (if stock moves significantly)
+Max Loss: Total premium paid
+Best When: Before a catalyst (but watch IV crush), IVR very low
+Break-even: Must move more than total premium paid
+
+STRATEGY 9: POOR MAN'S COVERED CALL (PMCC) — Best for Smaller Accounts
+Setup: Buy deep ITM LEAPS call (90+ DTE, 0.70+ Delta) + Sell short-term OTM call
+Acts like covered call but requires much less capital
+Best When: Bullish on stock long-term, want to collect premium
+
+═══════════════════════════════════════════════
+PART 5: LOSS MANAGEMENT — THE CRITICAL RULES
+═══════════════════════════════════════════════
+
+RULE 1: MAX LOSS PER TRADE
+Never risk more than 2-5% of total account on a single options trade.
+$10,000 account → max $200-500 per trade
+
+RULE 2: NEVER LET A WINNER BECOME A LOSER
+Set a profit target (50% of max for credit spreads).
+Once you reach it — CLOSE THE TRADE. Don't hold for more.
+
+RULE 3: STOP LOSS FOR DEBIT TRADES (Long Calls/Puts)
+Close the position if it loses 50% of premium paid.
+Example: Paid $3.00 for call → close at $1.50 (no exceptions)
+
+RULE 4: STOP LOSS FOR CREDIT TRADES (Short Options)
+Close if the position loses 2x the credit received (200% loss).
+Example: Collected $1.00 credit → close if option reaches $3.00
+
+RULE 5: NEVER HOLD THROUGH EARNINGS NAKED
+If you have a long call/put and earnings are 1-3 days away, close it.
+IV crush after earnings will destroy 30-50% of option value overnight.
+
+RULE 6: TIME DECAY MANAGEMENT
+Close long options by 21 DTE if not profitable — Theta decay accelerates.
+Roll or close credit spreads at 21 DTE.
+
+RULE 7: DO NOT AVERAGE DOWN ON LOSING LONG OPTIONS
+Unlike stocks, options can go to zero. Never add to a losing long option.
+
+RULE 8: SIZE APPROPRIATELY FOR DELTA
+High Delta (0.70+) position = large exposure. Treat like owning the stock.
+Low Delta (0.20) position = lottery ticket. Small size only.
+
+RULE 9: MAX PAIN — THE PINNING EFFECT
+At expiry, stocks tend to gravitate toward Max Pain (the strike where most options expire worthless).
+Use Max Pain as a reference for where stock might close at expiration.
+Don't fight the trend within 3-5 days of expiry if price is moving toward Max Pain.
+
+RULE 10: PUT/CALL RATIO INTERPRETATION
+P/C Ratio > 1.0: More puts than calls (bearish sentiment)
+P/C Ratio < 0.7: More calls than puts (bullish sentiment, possible complacency)
+P/C Ratio > 1.5: Extreme fear — often a contrarian BUY signal
+
+═══════════════════════════════════════════════
+PART 6: UNUSUAL OPTIONS ACTIVITY (UOA)
+═══════════════════════════════════════════════
+
+Unusual Options Activity = When volume is significantly higher than Open Interest
+This indicates someone is making a NEW large bet (not closing existing positions)
+
+BULLISH SIGNALS:
+- Large call volume spike at OTM strike
+- Calls bought on ask (aggressive — someone wants in NOW)
+- Volume/OI ratio > 5x on OTM calls
+- Bought 30-60 DTE (not too speculative)
+
+BEARISH SIGNALS:
+- Large put volume spike at OTM strike
+- Puts bought on ask
+- High volume on puts far below current price
+
+DARK POOL INDICATOR COMBINATION:
+UOA + stock near support + low RSI = Very strong buy signal
+UOA puts + stock near resistance + high RSI = Very strong sell signal
+
+═══════════════════════════════════════════════
+PART 7: BEST TOOLS & PLATFORMS (2025)
+═══════════════════════════════════════════════
+
+FREE TOOLS:
+1. Barchart.com — Free options flow, unusual activity screener, IV charts
+2. Market Chameleon — IV rank, IV percentile, earnings history
+3. Finviz.com — Stock screener with options filters
+4. SpotGamma.com — Gamma exposure, dealer positioning (free tier)
+5. Unusualwhales.com — Options flow, dark pool, political trades
+6. Options Profit Calculator (optionsprofitcalculator.com) — P/L visualization
+7. TradingView.com — Charts with options OI overlay
+8. CBOE.com/education — Free options education from the exchange itself
+
+PAID TOOLS (Worth It):
+1. Tastytrade Platform — Best for options traders. Free commissions on closing trades.
+   Features: IV rank, P50, expected move, liquid market scanner
+2. thinkorswim (TD Ameritrade/Schwab) — Professional-grade options analytics.
+   Features: Risk curves, Greeks real-time, advanced scanning
+3. Interactive Brokers (IBKR) — Best for active traders, lowest margin rates
+4. Unusual Whales Pro — Premium options flow with AI analysis
+5. Market Chameleon Pro — Best IV data and earnings analysis
+6. OptionStrat.com — Visual strategy builder and optimizer
+
+AI-POWERED OPTIONS TOOLS:
+1. Tastytrade AI scanner — Finds high IV rank, liquid options setups
+2. OptionAlpha — Automated options trading bots
+3. ThetaGang scanner — Premium selling opportunity finder
+4. StockAnalysis.com — Free options chain with IV data
+5. Sensibull (India/US) — AI options strategy recommender
+
+PYTHON LIBRARIES FOR OPTIONS ANALYSIS:
+1. yfinance — Free real-time options chains, Greeks
+2. py_vollib — Black-Scholes options pricing, Greeks calculation
+3. mibian — Options pricing (Black-Scholes, Black-76)
+4. QuantLib — Professional-grade derivatives pricing
+5. pandas-ta — Technical analysis including options indicators
+
+BEST EDUCATIONAL RESOURCES:
+1. CBOE Options Institute (cboe.com/education) — Free, from the exchange
+2. OCC's Options Education (optionseducation.org) — Comprehensive free courses
+3. Tastytrade Network (tastylive.com) — Daily live shows, proven research
+4. Options Playbook (optionsplaybook.com) — Strategy reference
+5. Khan Academy Finance — Free fundamentals
+
+TOP YOUTUBE CHANNELS FOR OPTIONS EDUCATION:
+1. Tastytrade — Research-backed options trading, daily shows
+2. Options with Davis — Clear explanations for all levels
+3. Sky View Trading — Options strategies explained visually
+4. InTheMoney — Options fundamentals, excellent for beginners
+5. CBOE Official Channel — Straight from the exchange
+
+BEST BOOKS:
+1. "Options as a Strategic Investment" - Lawrence McMillan (the bible)
+2. "Trading Options Greeks" - Dan Pasarelli (advanced Greeks)
+3. "The Tastytrade Manual" - Free PDF from Tastytrade
+4. "Get Rich with Options" - Lee Lowell
+5. "Option Volatility and Pricing" - Sheldon Natenberg
+
+═══════════════════════════════════════════════
+PART 8: OPTIONS SIGNALS BASED ON STOCK TECHNICALS
+═══════════════════════════════════════════════
+
+HOW TO COMBINE STOCK SIGNALS WITH OPTIONS STRATEGY:
+
+STOCK SIGNAL: STRONG BUY (Score ≥ +16, 80%+ bull confluence)
+→ Buy ATM or slightly OTM call (30-45 DTE)
+→ Or buy Bull Call Spread if IV rank > 40
+→ Delta target: 0.50-0.65
+→ Strike: ATM or 1-2 strikes OTM
+→ Stop: Close call if stock hits stop loss level
+
+STOCK SIGNAL: BUY (Score +9 to +15)
+→ Buy ATM call or Bull Call Spread (defined risk)
+→ Consider Cash Secured Put at support level
+→ Delta target: 0.40-0.55
+
+STOCK SIGNAL: MILD BUY (Score +3 to +8)
+→ Only Bull Call Spread (never naked call — signal not strong enough)
+→ Or Sell Cash Secured Put at strong support
+→ Lower size (half position)
+
+STOCK SIGNAL: HOLD (Score -2 to +2)
+→ No new directional options
+→ If already in position: sell covered call to collect premium (covered call)
+→ Iron Condor if stock is clearly rangebound
+
+STOCK SIGNAL: MILD SELL / SELL
+→ Buy ATM Put or Bear Put Spread
+→ Or sell Covered Call if you own shares
+→ Consider reducing long stock position
+
+STOCK SIGNAL: STRONG SELL (Score ≤ -16)
+→ Buy ATM Put
+→ Or Bear Put Spread for defined risk
+→ Close any call positions
+
+═══════════════════════════════════════════════
+PART 9: INVESTING BEST PRACTICES
+═══════════════════════════════════════════════
+
+CORE INVESTING PRINCIPLES:
+
+1. ASSET ALLOCATION RULE (100 minus age)
+Age 30 → 70% stocks, 30% bonds/cash
+Age 50 → 50% stocks, 50% bonds/cash
+Modern: Use 110-120 minus age for longer time horizons
+
+2. INDEX FUND CORE (Warren Buffett's advice)
+80% of portfolio: Low-cost index funds (SPY, QQQ, VTI)
+The average investor beats 80% of active fund managers with just index funds
+Expense ratio matters: 0.03% (Vanguard) vs 1.5% (active fund) = huge difference over decades
+
+3. DOLLAR COST AVERAGING (DCA)
+Invest fixed amount on fixed schedule (e.g., $500 every month)
+Removes emotional timing, automatically buys more at lower prices
+20-year DCA into S&P 500 has never resulted in a loss
+
+4. POSITION SIZING FOR ACTIVE TRADING
+Core Portfolio (60-70%): Index funds, blue chips — never touch
+Trading Account (20-30%): Active stocks, options
+Speculation (5-10%): High-risk plays, options, crypto
+
+5. TAX EFFICIENCY
+Long-term gains (>1 year): 15-20% tax rate
+Short-term gains (<1 year): Ordinary income rate (up to 37%)
+Use tax-loss harvesting: Sell losing positions to offset gains
+Max out tax-advantaged accounts first (IRA, 401k) before taxable
+
+6. BEST SECTORS FOR LONG-TERM WEALTH:
+Technology, Healthcare, Consumer Staples outperform long-term
+REITs: Inflation hedge, forced income distribution
+Dividend aristocrats: Companies that raised dividends 25+ consecutive years
+
+7. RISK MANAGEMENT FOR THE FULL PORTFOLIO:
+Never have more than 10% in a single stock
+Always keep 3-6 months expenses in cash
+Rebalance annually (sell winners, buy underperformers back to target %)

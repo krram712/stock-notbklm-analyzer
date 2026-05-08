@@ -1,0 +1,425 @@
+ADVANCED STOCK ANALYSIS - COMPLETE REFERENCE
+Fibonacci, VWAP, Ichimoku, Elliott Wave, Volume Profile, Parabolic SAR, Stochastic
+
+===========================================================================
+PART 1: FIBONACCI RETRACEMENT & EXTENSION
+===========================================================================
+
+FIBONACCI LEVELS (most watched by traders worldwide)
+- 23.6% - shallow retracement, strong trend
+- 38.2% - moderate retracement, common in strong trends
+- 50.0% - not Fibonacci but psychologically important
+- 61.8% - "golden ratio", most important level
+- 78.6% - deep retracement, last defense before trend reversal
+- 100%  - full retracement (trend reversal)
+
+EXTENSION LEVELS (profit targets)
+- 127.2% - first extension target
+- 161.8% - golden ratio extension, major target
+- 200.0% - second extension target
+- 261.8% - third extension, strong trending markets
+
+HOW TO DRAW FIBONACCI
+- Uptrend: draw from swing low to swing high
+- Downtrend: draw from swing high to swing low
+- Price tends to bounce at these levels
+- Best used with RSI, MACD confirmation
+
+FIBONACCI TRADING RULES
+1. Identify clear swing high and swing low
+2. Draw Fibonacci retracement tool
+3. Wait for price to pull back to a Fib level
+4. Look for confirmation candle at that level
+5. Enter trade with stop below next Fib level
+6. Target the previous swing high (or extension levels)
+
+===========================================================================
+PART 2: VWAP (VOLUME WEIGHTED AVERAGE PRICE)
+===========================================================================
+
+WHAT IS VWAP
+- Average price weighted by volume throughout the day
+- Formula: Sum(Price x Volume) / Sum(Volume)
+- Resets every trading day
+- Used by institutional traders as benchmark
+
+VWAP TRADING RULES
+- Price above VWAP = bullish bias (buyers in control)
+- Price below VWAP = bearish bias (sellers in control)
+- VWAP acts as dynamic support/resistance
+
+VWAP STRATEGIES
+1. VWAP Bounce: Buy when price pulls back to VWAP in uptrend
+2. VWAP Break: Buy when price breaks above VWAP with volume
+3. VWAP Rejection: Sell when price fails to break above VWAP
+
+ANCHORED VWAP
+- Start VWAP from a specific date (earnings, breakout, IPO)
+- More flexible than standard daily VWAP
+- Great for swing and position traders
+
+===========================================================================
+PART 3: STOCHASTIC OSCILLATOR
+===========================================================================
+
+CALCULATION
+- Fast Stochastic %K = (Current Close - Lowest Low) / (Highest High - Lowest Low) x 100
+- Slow Stochastic %D = 3-period SMA of %K
+- Standard settings: 14, 3, 3
+
+SIGNALS
+- Above 80 = overbought (potential sell)
+- Below 20 = oversold (potential buy)
+- %K crossing above %D = bullish signal
+- %K crossing below %D = bearish signal
+- Divergence = strongest signal
+
+STOCHASTIC + RSI STRATEGY
+- Enter long when both Stochastic and RSI are oversold
+- Exit when both are overbought
+- Much higher probability than using either alone
+
+===========================================================================
+PART 4: ICHIMOKU CLOUD
+===========================================================================
+
+FIVE COMPONENTS
+1. Tenkan-sen (Conversion Line): (9-period high + 9-period low) / 2
+2. Kijun-sen (Base Line): (26-period high + 26-period low) / 2
+3. Senkou Span A (Leading Span A): (Tenkan + Kijun) / 2, plotted 26 periods ahead
+4. Senkou Span B (Leading Span B): (52-period high + 52-period low) / 2, plotted 26 periods ahead
+5. Chikou Span (Lagging Span): Current close plotted 26 periods back
+
+THE CLOUD (Kumo)
+- Area between Senkou Span A and B
+- Green cloud (Span A > Span B) = bullish
+- Red cloud (Span A < Span B) = bearish
+- Price above cloud = strong uptrend
+- Price below cloud = strong downtrend
+- Price inside cloud = consolidation
+
+ICHIMOKU BUY SIGNAL (all 5 conditions = strongest)
+1. Price is above the cloud
+2. Cloud ahead is green
+3. Tenkan-sen above Kijun-sen
+4. Chikou Span above price from 26 periods ago
+5. Price above Tenkan and Kijun
+
+===========================================================================
+PART 5: PARABOLIC SAR
+===========================================================================
+
+WHAT IT IS
+- "Stop and Reverse" indicator
+- Dots appear above price = downtrend (sell signal)
+- Dots appear below price = uptrend (buy signal)
+- When dots flip sides = potential trend reversal
+
+SETTINGS
+- Step (acceleration factor): 0.02 default
+- Maximum: 0.20 default
+- Higher step = more sensitive, more signals
+
+PARABOLIC SAR STRATEGY
+- Use as trailing stop loss in trending markets
+- Combine with ADX to confirm trend strength
+- Not useful in choppy/ranging markets
+
+===========================================================================
+PART 6: ELLIOTT WAVE PRINCIPLE
+===========================================================================
+
+THE 5-3 WAVE PATTERN
+Impulse (5 waves with trend):
+- Wave 1: Initial move up
+- Wave 2: Correction (never below Wave 1 start)
+- Wave 3: Strongest and longest wave (never shortest)
+- Wave 4: Correction (never overlaps Wave 1 top)
+- Wave 5: Final push up (often weakest)
+
+Corrective (3 waves against trend):
+- Wave A: First correction down
+- Wave B: Partial bounce up
+- Wave C: Final move down (often equals Wave A in length)
+
+FIBONACCI IN ELLIOTT WAVES
+- Wave 2 retraces 50-61.8% of Wave 1
+- Wave 3 extends 161.8% of Wave 1
+- Wave 4 retraces 38.2% of Wave 3
+- Wave 5 equals Wave 1 in length (often)
+- Wave C equals Wave A in length (often)
+
+===========================================================================
+PART 7: VOLUME PROFILE
+===========================================================================
+
+WHAT IT IS
+- Shows price levels where most volume traded
+- Point of Control (POC): price with highest volume
+- Value Area High (VAH): top of 70% volume area
+- Value Area Low (VAL): bottom of 70% volume area
+
+TRADING WITH VOLUME PROFILE
+- POC acts as strong support/resistance
+- Price tends to return to POC (mean reversion)
+- Break above VAH = bullish breakout
+- Break below VAL = bearish breakdown
+- Low volume nodes = price moves quickly through them
+- High volume nodes = price consolidates there
+
+===========================================================================
+PART 8: ADVANCED CANDLESTICK PATTERNS
+===========================================================================
+
+THREE OUTSIDE UP/DOWN
+- Three Outside Up: bearish candle + engulfing + confirmation = strong bullish reversal
+- Three Outside Down: bullish candle + engulfing + confirmation = strong bearish reversal
+
+ABANDONED BABY
+- Rare but powerful reversal pattern
+- Doji gaps away from prior candle
+- Next candle gaps in opposite direction and closes strongly
+- Very high accuracy reversal signal
+
+TWEEZER TOPS/BOTTOMS
+- Two candles with same high (top) or same low (bottom)
+- Tweezer Top = bearish reversal at resistance
+- Tweezer Bottom = bullish reversal at support
+
+RISING/FALLING THREE METHODS
+- Continuation pattern
+- Large candle + 3 small opposite candles + large candle in original direction
+- Confirms trend continuation after brief pause
+
+===========================================================================
+PART 9: ADVANCED PYTHON SCRIPTS
+===========================================================================
+
+SCRIPT 1: Fibonacci Retracement Levels Calculator
+
+import yfinance as yf
+import pandas as pd
+import matplotlib.pyplot as plt
+
+def fibonacci_levels(ticker, period="6mo"):
+    df = yf.download(ticker, period=period, progress=False, auto_adjust=True)
+    close = df['Close'].squeeze()
+    swing_high = close.max()
+    swing_low = close.min()
+    diff = swing_high - swing_low
+    levels = {
+        '0%':    swing_high,
+        '23.6%': swing_high - 0.236 * diff,
+        '38.2%': swing_high - 0.382 * diff,
+        '50.0%': swing_high - 0.500 * diff,
+        '61.8%': swing_high - 0.618 * diff,
+        '78.6%': swing_high - 0.786 * diff,
+        '100%':  swing_low
+    }
+    print("Fibonacci Levels for", ticker)
+    for label, price in levels.items():
+        print(f"  {label:>6}: ${price:.2f}")
+    return levels
+
+fibonacci_levels("AAPL")
+
+SCRIPT 2: VWAP Calculator
+
+import yfinance as yf
+import pandas as pd
+
+def calculate_vwap(ticker, period="1mo"):
+    df = yf.download(ticker, period=period, progress=False, auto_adjust=True)
+    high = df['High'].squeeze()
+    low = df['Low'].squeeze()
+    close = df['Close'].squeeze()
+    volume = df['Volume'].squeeze()
+    typical_price = (high + low + close) / 3
+    vwap = (typical_price * volume).cumsum() / volume.cumsum()
+    current = close.iloc[-1]
+    current_vwap = vwap.iloc[-1]
+    bias = "BULLISH (above VWAP)" if current > current_vwap else "BEARISH (below VWAP)"
+    print(f"Current Price: ${current:.2f}")
+    print(f"VWAP:          ${current_vwap:.2f}")
+    print(f"Bias:          {bias}")
+    return vwap
+
+calculate_vwap("NVDA")
+
+SCRIPT 3: Stochastic Oscillator
+
+import yfinance as yf
+import pandas as pd
+
+def stochastic(ticker, k=14, d=3):
+    df = yf.download(ticker, period="6mo", progress=False, auto_adjust=True)
+    high = df['High'].squeeze()
+    low = df['Low'].squeeze()
+    close = df['Close'].squeeze()
+    lowest_low = low.rolling(k).min()
+    highest_high = high.rolling(k).max()
+    k_line = 100 * (close - lowest_low) / (highest_high - lowest_low)
+    d_line = k_line.rolling(d).mean()
+    current_k = k_line.iloc[-1]
+    current_d = d_line.iloc[-1]
+    signal = "OVERSOLD" if current_k < 20 else "OVERBOUGHT" if current_k > 80 else "Neutral"
+    print(f"Stochastic %K: {current_k:.1f}")
+    print(f"Stochastic %D: {current_d:.1f}")
+    print(f"Signal: {signal}")
+    return k_line, d_line
+
+stochastic("META")
+
+SCRIPT 4: Parabolic SAR
+
+import yfinance as yf
+import pandas as pd
+import numpy as np
+
+def parabolic_sar(ticker, af_start=0.02, af_max=0.20):
+    df = yf.download(ticker, period="6mo", progress=False, auto_adjust=True)
+    high = df['High'].squeeze().values
+    low = df['Low'].squeeze().values
+    close = df['Close'].squeeze().values
+    n = len(close)
+    sar = np.zeros(n)
+    trend = np.zeros(n)
+    af = af_start
+    ep = low[0]
+    sar[0] = high[0]
+    trend[0] = -1  # start bearish
+
+    for i in range(1, n):
+        if trend[i-1] == 1:
+            sar[i] = sar[i-1] + af * (ep - sar[i-1])
+            sar[i] = min(sar[i], low[i-1], low[i-2] if i > 1 else low[i-1])
+            if low[i] < sar[i]:
+                trend[i] = -1
+                sar[i] = ep
+                ep = low[i]
+                af = af_start
+            else:
+                trend[i] = 1
+                if high[i] > ep:
+                    ep = high[i]
+                    af = min(af + af_start, af_max)
+        else:
+            sar[i] = sar[i-1] + af * (ep - sar[i-1])
+            sar[i] = max(sar[i], high[i-1], high[i-2] if i > 1 else high[i-1])
+            if high[i] > sar[i]:
+                trend[i] = 1
+                sar[i] = ep
+                ep = high[i]
+                af = af_start
+            else:
+                trend[i] = -1
+                if low[i] < ep:
+                    ep = low[i]
+                    af = min(af + af_start, af_max)
+
+    current_trend = "UPTREND (SAR below price)" if trend[-1] == 1 else "DOWNTREND (SAR above price)"
+    print(f"Parabolic SAR for {ticker}")
+    print(f"Current Price: ${close[-1]:.2f}")
+    print(f"SAR Level:     ${sar[-1]:.2f}")
+    print(f"Trend:         {current_trend}")
+    return pd.Series(sar, index=df.index)
+
+parabolic_sar("TSLA")
+
+SCRIPT 5: Multi-indicator Score Sheet for Watchlist
+
+import yfinance as yf
+import pandas as pd
+
+def full_analysis(ticker):
+    df = yf.download(ticker, period="6mo", progress=False, auto_adjust=True)
+    close = df['Close'].squeeze()
+    high = df['High'].squeeze()
+    low = df['Low'].squeeze()
+    volume = df['Volume'].squeeze()
+
+    # RSI
+    delta = close.diff()
+    gain = delta.where(delta > 0, 0).rolling(14).mean()
+    loss = (-delta.where(delta < 0, 0)).rolling(14).mean()
+    rsi = (100 - (100 / (1 + gain / loss))).iloc[-1]
+
+    # MACD
+    macd = close.ewm(span=12).mean() - close.ewm(span=26).mean()
+    signal = macd.ewm(span=9).mean()
+    macd_bull = macd.iloc[-1] > signal.iloc[-1]
+
+    # Bollinger
+    sma = close.rolling(20).mean()
+    std = close.rolling(20).std()
+    bb_pos = (close.iloc[-1] - (sma - 2*std).iloc[-1]) / (4 * std.iloc[-1])
+
+    # Stochastic
+    ll = low.rolling(14).min()
+    hh = high.rolling(14).max()
+    stoch = (100 * (close - ll) / (hh - ll)).iloc[-1]
+
+    # MAs
+    above_50 = close.iloc[-1] > close.rolling(50).mean().iloc[-1]
+    above_200 = close.iloc[-1] > close.rolling(200).mean().iloc[-1]
+
+    # Score
+    score = 0
+    if rsi < 30: score += 3
+    elif rsi < 45: score += 1
+    elif rsi > 70: score -= 3
+    elif rsi > 55: score -= 1
+    if macd_bull: score += 2
+    else: score -= 2
+    if stoch < 20: score += 2
+    elif stoch > 80: score -= 2
+    if above_50: score += 1
+    else: score -= 1
+    if above_200: score += 1
+    else: score -= 1
+
+    rating = "STRONG BUY" if score >= 5 else "BUY" if score >= 2 else "HOLD" if score >= -1 else "SELL" if score >= -4 else "STRONG SELL"
+
+    return {
+        'Ticker': ticker, 'Price': round(close.iloc[-1], 2),
+        'RSI': round(rsi, 1), 'MACD': 'Bull' if macd_bull else 'Bear',
+        'Stoch': round(stoch, 1), '>SMA50': above_50, '>SMA200': above_200,
+        'Score': score, 'Rating': rating
+    }
+
+watchlist = ["AAPL", "GOOGL", "MSFT", "TSLA", "NVDA", "META", "AMZN", "NFLX", "AMD", "SPY"]
+results = pd.DataFrame([full_analysis(t) for t in watchlist])
+results = results.sort_values('Score', ascending=False)
+print(results.to_string(index=False))
+
+===========================================================================
+PART 10: RISK MANAGEMENT & POSITION SIZING
+===========================================================================
+
+KELLY CRITERION (optimal position sizing)
+- Kelly % = Win Rate - (Loss Rate / Win-Loss Ratio)
+- Example: 60% win rate, average win 2x average loss
+  Kelly = 0.60 - (0.40 / 2.0) = 0.40 (40% of capital)
+- Use half-Kelly (20%) to reduce risk
+
+POSITION SIZE FORMULA
+- Risk per trade = Account x 0.02 (2% rule)
+- Shares = Risk per trade / (Entry - Stop Loss)
+- Example: $10,000 account, 2% risk = $200 risk
+  Entry $50, Stop $47 = $3 risk per share
+  Shares = $200 / $3 = 66 shares
+
+PORTFOLIO HEAT
+- Total risk across all open positions
+- Never exceed 10-15% portfolio heat
+- Reduce size if heat is high
+
+DRAWDOWN RULES
+- 10% drawdown: reduce position sizes by 25%
+- 20% drawdown: reduce position sizes by 50%
+- 30% drawdown: stop trading, review strategy
+
+SECTOR DIVERSIFICATION
+- No more than 30% in one sector
+- Include defensive stocks (utilities, consumer staples)
+- Balance growth vs value vs dividend stocks
